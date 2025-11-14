@@ -1,0 +1,8 @@
+CSD.csv
+CSD_5000.csv
+CSD_SD_npy_small/
+Data_SD_Bradley/
+ML_conda_env.yml
+__pycache__/
+bradley_original.csv
+
